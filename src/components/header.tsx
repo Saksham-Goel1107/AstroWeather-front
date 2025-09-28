@@ -4,7 +4,7 @@ import { ThemeToggle } from "./theme-toggle";
 import { useTheme } from "@/context/theme-provider";
 
 export function Header() {
-  const { theme } = useTheme();
+  useTheme();
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
